@@ -1,0 +1,211 @@
+{
+  "verifiedOn": "2026-10-19",
+  "method": "Programme names, deadlines and conditions were read from official pages where a search returned them and cross-checked against secondary summaries. Items that only a secondary source confirmed, or that were not found, are listed under 'unverified'. No eligibility is inferred from the applicant's profile. Each programme carries its own verification date; entries without one use the file-level date.",
+  "programmes": {
+    "said": {
+      "name": "Saïd Foundation Scholarship",
+      "status": "Closed (deadline passed)",
+      "deadline": "Closed on Friday 30 October 2026, 17:00 UK time (2027/28 cycle; opened 1 September 2026). Secondary summaries report interviews in March 2027 and decisions by early June 2027.",
+      "facts": [
+        "One-year master's courses at UK universities; nationals of Syria, Jordan, Lebanon and Palestine.",
+        "Candidates apply to one or more of the Foundation's partner universities; a non-partner course is considered only if no partner offers it.",
+        "Secondary summaries report an English certificate dated after 1 September 2025, three reference letters, a CV of at most two pages, and evidence of the course application by 29 January 2027."
+      ],
+      "unverified": [
+        "Exact current wording of the English-language, CV-length and course-evidence requirements: confirm on the Foundation's required-documents and English-language pages."
+      ],
+      "sources": [
+        {
+          "label": "Saïd Foundation: scholarships (official)",
+          "url": "https://saidfoundation.org/scholarships/"
+        }
+      ],
+      "verifiedOn": "2026-11-11"
+    },
+    "daad": {
+      "name": "DAAD Study Scholarships: Master Studies for All Academic Disciplines",
+      "status": "Official verification required",
+      "deadline": "Set per country of application on the DAAD portal. Secondary sources report dates between 30 October and 16 November 2026 for different countries; the date for Syria was not confirmed, and the earliest of these has already passed.",
+      "facts": [
+        "Funded by the German Federal Foreign Office; covers a master's degree in Germany or one study year within a master's programme.",
+        "Applicants must hold a first degree by the start of funding; as a rule the degree should not be older than six years at the deadline.",
+        "DAAD sets no language requirement of its own; the host university's admission conditions still apply and are applied for separately."
+      ],
+      "unverified": [
+        "Country-specific deadline and application route for applicants resident in Syria: select the country and the 'Graduates' status on the DAAD application-procedure tab."
+      ],
+      "sources": [
+        {
+          "label": "DAAD: programme page (official)",
+          "url": "https://www.daad.de/go/en/stipa50026200"
+        },
+        {
+          "label": "DAAD: scholarship database (official)",
+          "url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/"
+        }
+      ],
+      "verifiedOn": "2026-11-11"
+    },
+    "maia": {
+      "name": "MAIA Erasmus Mundus Joint Master (Medical Imaging and Applications)",
+      "status": "Call reported open; dates not confirmed by the programme",
+      "deadline": "A scholarship listing (secondary source) reports applications opening on 24 November 2026 and an Erasmus Mundus scholarship deadline of 19 February 2027. The programme's own admission page that I could reach still said the call would tentatively run from November 2026 to February 2027.",
+      "facts": [
+        "Two-year joint master coordinated by the University of Girona with the universities of Burgundy and Cassino; the programme page states that the consortium received Erasmus Mundus funding for the 2027–2029 edition after a curriculum renewal.",
+        "The scholarship application is part of the online application to the master; after the scholarship deadline, applicants can still apply without the scholarship (programme FAQ).",
+        "Applicants who have previously held an Erasmus Mundus Joint Master scholarship are not eligible for another."
+      ],
+      "unverified": [
+        "The opening and closing dates; the programme's own page did not show them. A search also returned an online application form for 2027–2029 that I did not confirm is the programme's. The programme site has moved to maiamaster.org, so confirm dates there."
+      ],
+      "sources": [
+        {
+          "label": "MAIA master (official, new address)",
+          "url": "https://maiamaster.org"
+        },
+        {
+          "label": "Erasmus+: 37 new Erasmus Mundus Joint Masters selected in 2026 (official)",
+          "url": "https://erasmus-plus.ec.europa.eu/node/5906"
+        },
+        {
+          "label": "Scholarship listing reporting the dates (secondary source)",
+          "url": "https://scholarshipspace.org/scholarship/maia-erasmus-mundus/"
+        }
+      ],
+      "verifiedOn": "2026-12-10"
+    },
+    "emai": {
+      "name": "EMAI Erasmus Mundus Joint Master in Artificial Intelligence",
+      "status": "Eligibility uncertain",
+      "deadline": "Not announced. The previous scholarship window ran from 15 November to 20 December 2025 (secondary source). No 2027 call was found on 11 November 2026.",
+      "facts": [
+        "Coordinated by Pompeu Fabra University with Sapienza, Radboud and Ljubljana; the UPF project page lists the funding period as 2022 to 2027.",
+        "Applicants who previously received an Erasmus Mundus scholarship are not eligible for another (programme FAQ)."
+      ],
+      "unverified": [
+        "No call for a 2027 intake was found. Confirm with the consortium that a 2027 intake exists before relying on this route."
+      ],
+      "sources": [
+        {
+          "label": "EMAI at UPF (official)",
+          "url": "https://www.upf.edu/web/emai"
+        },
+        {
+          "label": "EMAI: frequently asked questions (official)",
+          "url": "https://www.upf.edu/web/emai/faqs"
+        }
+      ],
+      "verifiedOn": "2026-11-11"
+    },
+    "eiffel": {
+      "name": "France Excellence Eiffel Scholarship",
+      "status": "Open (host-dependent)",
+      "deadline": "Institutions set earlier windows of their own: one French university listed 12 to 29 October 2026 for master's nominations (closed) and another 26 October to 16 November 2026. Campus France's deadline for institutions is early January 2027 (sources give 6 or 8 January).",
+      "facts": [
+        "Funds master's and PhD study in France; only French higher-education institutions can submit applications, so students cannot apply directly.",
+        "Reserved for non-French nationals; cannot be combined with another French government scholarship.",
+        "The 2027-28 call is announced as open by participating universities."
+      ],
+      "unverified": [
+        "The Campus France programme page itself was not retrieved; deadlines above come from university announcements."
+      ],
+      "sources": [
+        {
+          "label": "Université Paris-Saclay: Eiffel call (official)",
+          "url": "https://www.universite-paris-saclay.fr/en/admission/bourses-et-aides-financieres/france-excellence-eiffel-scholarship"
+        },
+        {
+          "label": "Université Paris Cité: Eiffel 2027 (official)",
+          "url": "https://u-paris.fr/language/en/eiffel-excellence-scholarship-2027/"
+        }
+      ],
+      "verifiedOn": "2026-11-11"
+    },
+    "bseisu": {
+      "name": "Bseisu Foundation partner scholarships",
+      "status": "Upcoming / not yet announced",
+      "deadline": "The 2026/27 rounds have closed (Edinburgh 13 March 2026, Warwick 15 April 2026, Glasgow closed). 2027/28 rounds are not yet announced.",
+      "facts": [
+        "Awards run through named UK partner universities, each with its own deadline and eligible programmes.",
+        "Nationality: Syria, Jordan, Lebanon or Palestine. The Edinburgh route additionally requires refugee or displaced status, including internal displacement."
+      ],
+      "unverified": [
+        "Which partner universities will offer awards for 2027/28, and their dates."
+      ],
+      "sources": [
+        {
+          "label": "Bseisu Foundation (official)",
+          "url": "https://www.bseisufoundation.org"
+        },
+        {
+          "label": "University of Edinburgh: Bseisu scholarship (official)",
+          "url": "https://global.ed.ac.uk/education-beyond-borders/the-bseisu-university-of-edinburgh-scholarship-20262027"
+        },
+        {
+          "label": "University of Glasgow: Bseisu scholarship (official)",
+          "url": "https://www.gla.ac.uk/scholarships/thebseisu-universityofglasgowscholarship/"
+        },
+        {
+          "label": "University of Warwick: Bseisu-WMG scholarships (official)",
+          "url": "https://warwick.ac.uk/study/scholarships-and-bursaries/scholarships/bseisu-wmg-scholarships"
+        }
+      ]
+    },
+    "stipendium": {
+      "name": "Stipendium Hungaricum",
+      "status": "Opening reported (2027/28 call); programme page not reached",
+      "deadline": "A Hungarian university's own page reports the 2027/28 application period as 15 November 2026 to 15 January 2027. Another university's page still said the application was not open. I could not reach the programme's call page, so the dates are not confirmed.",
+      "facts": [
+        "Applications are made on the official platform; separate calls exist for bachelor's, master's and non-degree study, and for doctoral study."
+      ],
+      "unverified": [
+        "Whether applicants from Syria apply directly or through a nominating authority is set in each year's call and was not verified.",
+        "The programme's own call text and dates for 2027/28."
+      ],
+      "sources": [
+        {
+          "label": "University of Pannonia: 2027/28 application period (university page, not the programme's)",
+          "url": "https://international.uni-pannon.hu/hirek-aktualitasok/news/discover-yourself-discover-your-potential-discover-pannonia"
+        },
+        {
+          "label": "Stipendium Hungaricum: application information (official)",
+          "url": "https://stipendiumhungaricum.hu/apply/"
+        },
+        {
+          "label": "Stipendium Hungaricum: application platform (official)",
+          "url": "https://apply.stipendiumhungaricum.hu/"
+        }
+      ],
+      "verifiedOn": "2026-12-10"
+    },
+    "fulbright": {
+      "name": "Fulbright Foreign Student Program",
+      "status": "Eligibility uncertain",
+      "deadline": "No current Syria-specific call was found. The 2027-28 deadlines found for other countries in the region fell between May and August 2026.",
+      "facts": [
+        "The program is administered country by country; deadlines and eligibility are set by the responsible embassy or commission.",
+        "Syria appeared among eligible countries in a 2022 report; this was not confirmed for the 2027-28 cycle."
+      ],
+      "unverified": [
+        "Whether a Syria country program is running for 2027-28. Official program root: foreign.fulbrightonline.org (not retrieved in this verification)."
+      ],
+      "sources": [
+        {
+          "label": "Fulbright Foreign Student Program (official)",
+          "url": "https://foreign.fulbrightonline.org"
+        }
+      ]
+    }
+  },
+  "notDeployed": {
+    "reason": "The applicant's own 2027 list (October 2026) no longer includes these programmes. Their pages were removed from the deployed site and are not part of this source release (delivered separately as an archive). To restore one, copy its folder back under client/public/, add an entry to this file and run scripts/apply-scholarship-status.mjs.",
+    "programmes": [
+      "chevening",
+      "kaust",
+      "eminent",
+      "emmah",
+      "microscom",
+      "turkiye"
+    ]
+  }
+}

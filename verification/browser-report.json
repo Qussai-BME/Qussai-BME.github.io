@@ -1,0 +1,6692 @@
+{
+ "server": "dist/ via local static server",
+ "checks": [
+  {
+   "name": "no horizontal overflow /@320",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /@320",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /@320",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /@320",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /@320",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /@320",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /@320",
+   "pass": true,
+   "detail": "width=device-width, initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /research/@320",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /research/@320",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /research/@320",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /research/@320",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /research/@320",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /research/@320",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /research/@320",
+   "pass": true,
+   "detail": "width=device-width, initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /systems/@320",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /systems/@320",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /systems/@320",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /systems/@320",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /systems/@320",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /systems/@320",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /systems/@320",
+   "pass": true,
+   "detail": "width=device-width, initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /outputs/@320",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /outputs/@320",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /outputs/@320",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /outputs/@320",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /outputs/@320",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /outputs/@320",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /outputs/@320",
+   "pass": true,
+   "detail": "width=device-width, initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /cv/@320",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /cv/@320",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /cv/@320",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /cv/@320",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /cv/@320",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /cv/@320",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /cv/@320",
+   "pass": true,
+   "detail": "width=device-width, initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /about/@320",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /about/@320",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /about/@320",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /about/@320",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /about/@320",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /about/@320",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /about/@320",
+   "pass": true,
+   "detail": "width=device-width, initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /contact/@320",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /contact/@320",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /contact/@320",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /contact/@320",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /contact/@320",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /contact/@320",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /contact/@320",
+   "pass": true,
+   "detail": "width=device-width, initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /research/metric-integrity/@320",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /research/metric-integrity/@320",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /research/metric-integrity/@320",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /research/metric-integrity/@320",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /research/metric-integrity/@320",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /research/metric-integrity/@320",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /research/metric-integrity/@320",
+   "pass": true,
+   "detail": "width=device-width, initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /research/minirocket-domain-shift/@320",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /research/minirocket-domain-shift/@320",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /research/minirocket-domain-shift/@320",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /research/minirocket-domain-shift/@320",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /research/minirocket-domain-shift/@320",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /research/minirocket-domain-shift/@320",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /research/minirocket-domain-shift/@320",
+   "pass": true,
+   "detail": "width=device-width, initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /research/lite-dan/@320",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /research/lite-dan/@320",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /research/lite-dan/@320",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /research/lite-dan/@320",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /research/lite-dan/@320",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /research/lite-dan/@320",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /research/lite-dan/@320",
+   "pass": true,
+   "detail": "width=device-width, initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /research/eeg-evaluation/@320",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /research/eeg-evaluation/@320",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /research/eeg-evaluation/@320",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /research/eeg-evaluation/@320",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /research/eeg-evaluation/@320",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /research/eeg-evaluation/@320",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /research/eeg-evaluation/@320",
+   "pass": true,
+   "detail": "width=device-width, initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /research/transparent-eeg-emg-fusion/@320",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /research/transparent-eeg-emg-fusion/@320",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /research/transparent-eeg-emg-fusion/@320",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /research/transparent-eeg-emg-fusion/@320",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /research/transparent-eeg-emg-fusion/@320",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /research/transparent-eeg-emg-fusion/@320",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /research/transparent-eeg-emg-fusion/@320",
+   "pass": true,
+   "detail": "width=device-width, initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /research/control-utility/@320",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /research/control-utility/@320",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /research/control-utility/@320",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /research/control-utility/@320",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /research/control-utility/@320",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /research/control-utility/@320",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /research/control-utility/@320",
+   "pass": true,
+   "detail": "width=device-width, initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /said/@320",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /said/@320",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /said/@320",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /said/@320",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /said/@320",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /said/@320",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /said/@320",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /said/cv.html@320",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /said/cv.html@320",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /said/cv.html@320",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /said/cv.html@320",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /said/cv.html@320",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /said/cv.html@320",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /said/cv.html@320",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /said/evidence.html@320",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /said/evidence.html@320",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /said/evidence.html@320",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /said/evidence.html@320",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /said/evidence.html@320",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /said/evidence.html@320",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /said/evidence.html@320",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /daad/@320",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /daad/@320",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /daad/@320",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /daad/@320",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /daad/@320",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /daad/@320",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /daad/@320",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /daad/cv.html@320",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /daad/cv.html@320",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /daad/cv.html@320",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /daad/cv.html@320",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /daad/cv.html@320",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /daad/cv.html@320",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /daad/cv.html@320",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /daad/evidence.html@320",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /daad/evidence.html@320",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /daad/evidence.html@320",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /daad/evidence.html@320",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /daad/evidence.html@320",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /daad/evidence.html@320",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /daad/evidence.html@320",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /maia/@320",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /maia/@320",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /maia/@320",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /maia/@320",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /maia/@320",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /maia/@320",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /maia/@320",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /maia/cv.html@320",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /maia/cv.html@320",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /maia/cv.html@320",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /maia/cv.html@320",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /maia/cv.html@320",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /maia/cv.html@320",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /maia/cv.html@320",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /maia/evidence.html@320",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /maia/evidence.html@320",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /maia/evidence.html@320",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /maia/evidence.html@320",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /maia/evidence.html@320",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /maia/evidence.html@320",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /maia/evidence.html@320",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /emai/@320",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /emai/@320",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /emai/@320",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /emai/@320",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /emai/@320",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /emai/@320",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /emai/@320",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /emai/cv.html@320",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /emai/cv.html@320",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /emai/cv.html@320",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /emai/cv.html@320",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /emai/cv.html@320",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /emai/cv.html@320",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /emai/cv.html@320",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /emai/evidence.html@320",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /emai/evidence.html@320",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /emai/evidence.html@320",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /emai/evidence.html@320",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /emai/evidence.html@320",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /emai/evidence.html@320",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /emai/evidence.html@320",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /eiffel/@320",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /eiffel/@320",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /eiffel/@320",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /eiffel/@320",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /eiffel/@320",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /eiffel/@320",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /eiffel/@320",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /eiffel/cv.html@320",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /eiffel/cv.html@320",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /eiffel/cv.html@320",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /eiffel/cv.html@320",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /eiffel/cv.html@320",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /eiffel/cv.html@320",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /eiffel/cv.html@320",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /eiffel/evidence.html@320",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /eiffel/evidence.html@320",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /eiffel/evidence.html@320",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /eiffel/evidence.html@320",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /eiffel/evidence.html@320",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /eiffel/evidence.html@320",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /eiffel/evidence.html@320",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /bseisu/@320",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /bseisu/@320",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /bseisu/@320",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /bseisu/@320",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /bseisu/@320",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /bseisu/@320",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /bseisu/@320",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /bseisu/cv.html@320",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /bseisu/cv.html@320",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /bseisu/cv.html@320",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /bseisu/cv.html@320",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /bseisu/cv.html@320",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /bseisu/cv.html@320",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /bseisu/cv.html@320",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /bseisu/evidence.html@320",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /bseisu/evidence.html@320",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /bseisu/evidence.html@320",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /bseisu/evidence.html@320",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /bseisu/evidence.html@320",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /bseisu/evidence.html@320",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /bseisu/evidence.html@320",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /stipendium/@320",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /stipendium/@320",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /stipendium/@320",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /stipendium/@320",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /stipendium/@320",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /stipendium/@320",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /stipendium/@320",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /stipendium/cv.html@320",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /stipendium/cv.html@320",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /stipendium/cv.html@320",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /stipendium/cv.html@320",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /stipendium/cv.html@320",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /stipendium/cv.html@320",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /stipendium/cv.html@320",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /stipendium/evidence.html@320",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /stipendium/evidence.html@320",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /stipendium/evidence.html@320",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /stipendium/evidence.html@320",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /stipendium/evidence.html@320",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /stipendium/evidence.html@320",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /stipendium/evidence.html@320",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /fulbright/@320",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /fulbright/@320",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /fulbright/@320",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /fulbright/@320",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /fulbright/@320",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /fulbright/@320",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /fulbright/@320",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /fulbright/cv.html@320",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /fulbright/cv.html@320",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /fulbright/cv.html@320",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /fulbright/cv.html@320",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /fulbright/cv.html@320",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /fulbright/cv.html@320",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /fulbright/cv.html@320",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /fulbright/evidence.html@320",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /fulbright/evidence.html@320",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /fulbright/evidence.html@320",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /fulbright/evidence.html@320",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /fulbright/evidence.html@320",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /fulbright/evidence.html@320",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /fulbright/evidence.html@320",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /@390",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /@390",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /@390",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /@390",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /@390",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /@390",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /@390",
+   "pass": true,
+   "detail": "width=device-width, initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /research/@390",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /research/@390",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /research/@390",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /research/@390",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /research/@390",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /research/@390",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /research/@390",
+   "pass": true,
+   "detail": "width=device-width, initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /systems/@390",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /systems/@390",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /systems/@390",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /systems/@390",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /systems/@390",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /systems/@390",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /systems/@390",
+   "pass": true,
+   "detail": "width=device-width, initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /outputs/@390",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /outputs/@390",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /outputs/@390",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /outputs/@390",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /outputs/@390",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /outputs/@390",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /outputs/@390",
+   "pass": true,
+   "detail": "width=device-width, initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /cv/@390",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /cv/@390",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /cv/@390",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /cv/@390",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /cv/@390",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /cv/@390",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /cv/@390",
+   "pass": true,
+   "detail": "width=device-width, initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /about/@390",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /about/@390",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /about/@390",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /about/@390",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /about/@390",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /about/@390",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /about/@390",
+   "pass": true,
+   "detail": "width=device-width, initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /contact/@390",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /contact/@390",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /contact/@390",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /contact/@390",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /contact/@390",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /contact/@390",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /contact/@390",
+   "pass": true,
+   "detail": "width=device-width, initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /research/metric-integrity/@390",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /research/metric-integrity/@390",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /research/metric-integrity/@390",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /research/metric-integrity/@390",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /research/metric-integrity/@390",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /research/metric-integrity/@390",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /research/metric-integrity/@390",
+   "pass": true,
+   "detail": "width=device-width, initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /research/minirocket-domain-shift/@390",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /research/minirocket-domain-shift/@390",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /research/minirocket-domain-shift/@390",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /research/minirocket-domain-shift/@390",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /research/minirocket-domain-shift/@390",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /research/minirocket-domain-shift/@390",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /research/minirocket-domain-shift/@390",
+   "pass": true,
+   "detail": "width=device-width, initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /research/lite-dan/@390",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /research/lite-dan/@390",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /research/lite-dan/@390",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /research/lite-dan/@390",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /research/lite-dan/@390",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /research/lite-dan/@390",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /research/lite-dan/@390",
+   "pass": true,
+   "detail": "width=device-width, initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /research/eeg-evaluation/@390",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /research/eeg-evaluation/@390",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /research/eeg-evaluation/@390",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /research/eeg-evaluation/@390",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /research/eeg-evaluation/@390",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /research/eeg-evaluation/@390",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /research/eeg-evaluation/@390",
+   "pass": true,
+   "detail": "width=device-width, initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /research/transparent-eeg-emg-fusion/@390",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /research/transparent-eeg-emg-fusion/@390",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /research/transparent-eeg-emg-fusion/@390",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /research/transparent-eeg-emg-fusion/@390",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /research/transparent-eeg-emg-fusion/@390",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /research/transparent-eeg-emg-fusion/@390",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /research/transparent-eeg-emg-fusion/@390",
+   "pass": true,
+   "detail": "width=device-width, initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /research/control-utility/@390",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /research/control-utility/@390",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /research/control-utility/@390",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /research/control-utility/@390",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /research/control-utility/@390",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /research/control-utility/@390",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /research/control-utility/@390",
+   "pass": true,
+   "detail": "width=device-width, initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /said/@390",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /said/@390",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /said/@390",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /said/@390",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /said/@390",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /said/@390",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /said/@390",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /said/cv.html@390",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /said/cv.html@390",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /said/cv.html@390",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /said/cv.html@390",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /said/cv.html@390",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /said/cv.html@390",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /said/cv.html@390",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /said/evidence.html@390",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /said/evidence.html@390",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /said/evidence.html@390",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /said/evidence.html@390",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /said/evidence.html@390",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /said/evidence.html@390",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /said/evidence.html@390",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /daad/@390",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /daad/@390",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /daad/@390",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /daad/@390",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /daad/@390",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /daad/@390",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /daad/@390",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /daad/cv.html@390",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /daad/cv.html@390",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /daad/cv.html@390",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /daad/cv.html@390",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /daad/cv.html@390",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /daad/cv.html@390",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /daad/cv.html@390",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /daad/evidence.html@390",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /daad/evidence.html@390",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /daad/evidence.html@390",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /daad/evidence.html@390",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /daad/evidence.html@390",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /daad/evidence.html@390",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /daad/evidence.html@390",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /maia/@390",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /maia/@390",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /maia/@390",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /maia/@390",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /maia/@390",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /maia/@390",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /maia/@390",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /maia/cv.html@390",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /maia/cv.html@390",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /maia/cv.html@390",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /maia/cv.html@390",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /maia/cv.html@390",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /maia/cv.html@390",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /maia/cv.html@390",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /maia/evidence.html@390",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /maia/evidence.html@390",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /maia/evidence.html@390",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /maia/evidence.html@390",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /maia/evidence.html@390",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /maia/evidence.html@390",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /maia/evidence.html@390",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /emai/@390",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /emai/@390",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /emai/@390",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /emai/@390",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /emai/@390",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /emai/@390",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /emai/@390",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /emai/cv.html@390",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /emai/cv.html@390",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /emai/cv.html@390",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /emai/cv.html@390",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /emai/cv.html@390",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /emai/cv.html@390",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /emai/cv.html@390",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /emai/evidence.html@390",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /emai/evidence.html@390",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /emai/evidence.html@390",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /emai/evidence.html@390",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /emai/evidence.html@390",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /emai/evidence.html@390",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /emai/evidence.html@390",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /eiffel/@390",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /eiffel/@390",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /eiffel/@390",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /eiffel/@390",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /eiffel/@390",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /eiffel/@390",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /eiffel/@390",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /eiffel/cv.html@390",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /eiffel/cv.html@390",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /eiffel/cv.html@390",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /eiffel/cv.html@390",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /eiffel/cv.html@390",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /eiffel/cv.html@390",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /eiffel/cv.html@390",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /eiffel/evidence.html@390",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /eiffel/evidence.html@390",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /eiffel/evidence.html@390",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /eiffel/evidence.html@390",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /eiffel/evidence.html@390",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /eiffel/evidence.html@390",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /eiffel/evidence.html@390",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /bseisu/@390",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /bseisu/@390",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /bseisu/@390",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /bseisu/@390",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /bseisu/@390",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /bseisu/@390",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /bseisu/@390",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /bseisu/cv.html@390",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /bseisu/cv.html@390",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /bseisu/cv.html@390",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /bseisu/cv.html@390",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /bseisu/cv.html@390",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /bseisu/cv.html@390",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /bseisu/cv.html@390",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /bseisu/evidence.html@390",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /bseisu/evidence.html@390",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /bseisu/evidence.html@390",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /bseisu/evidence.html@390",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /bseisu/evidence.html@390",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /bseisu/evidence.html@390",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /bseisu/evidence.html@390",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /stipendium/@390",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /stipendium/@390",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /stipendium/@390",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /stipendium/@390",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /stipendium/@390",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /stipendium/@390",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /stipendium/@390",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /stipendium/cv.html@390",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /stipendium/cv.html@390",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /stipendium/cv.html@390",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /stipendium/cv.html@390",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /stipendium/cv.html@390",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /stipendium/cv.html@390",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /stipendium/cv.html@390",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /stipendium/evidence.html@390",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /stipendium/evidence.html@390",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /stipendium/evidence.html@390",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /stipendium/evidence.html@390",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /stipendium/evidence.html@390",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /stipendium/evidence.html@390",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /stipendium/evidence.html@390",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /fulbright/@390",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /fulbright/@390",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /fulbright/@390",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /fulbright/@390",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /fulbright/@390",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /fulbright/@390",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /fulbright/@390",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /fulbright/cv.html@390",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /fulbright/cv.html@390",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /fulbright/cv.html@390",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /fulbright/cv.html@390",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /fulbright/cv.html@390",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /fulbright/cv.html@390",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /fulbright/cv.html@390",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /fulbright/evidence.html@390",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /fulbright/evidence.html@390",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /fulbright/evidence.html@390",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /fulbright/evidence.html@390",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /fulbright/evidence.html@390",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /fulbright/evidence.html@390",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /fulbright/evidence.html@390",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /@768",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /@768",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /@768",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /@768",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /@768",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /@768",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /@768",
+   "pass": true,
+   "detail": "width=device-width, initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /research/@768",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /research/@768",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /research/@768",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /research/@768",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /research/@768",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /research/@768",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /research/@768",
+   "pass": true,
+   "detail": "width=device-width, initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /systems/@768",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /systems/@768",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /systems/@768",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /systems/@768",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /systems/@768",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /systems/@768",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /systems/@768",
+   "pass": true,
+   "detail": "width=device-width, initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /outputs/@768",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /outputs/@768",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /outputs/@768",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /outputs/@768",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /outputs/@768",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /outputs/@768",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /outputs/@768",
+   "pass": true,
+   "detail": "width=device-width, initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /cv/@768",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /cv/@768",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /cv/@768",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /cv/@768",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /cv/@768",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /cv/@768",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /cv/@768",
+   "pass": true,
+   "detail": "width=device-width, initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /about/@768",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /about/@768",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /about/@768",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /about/@768",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /about/@768",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /about/@768",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /about/@768",
+   "pass": true,
+   "detail": "width=device-width, initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /contact/@768",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /contact/@768",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /contact/@768",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /contact/@768",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /contact/@768",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /contact/@768",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /contact/@768",
+   "pass": true,
+   "detail": "width=device-width, initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /research/metric-integrity/@768",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /research/metric-integrity/@768",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /research/metric-integrity/@768",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /research/metric-integrity/@768",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /research/metric-integrity/@768",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /research/metric-integrity/@768",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /research/metric-integrity/@768",
+   "pass": true,
+   "detail": "width=device-width, initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /research/minirocket-domain-shift/@768",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /research/minirocket-domain-shift/@768",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /research/minirocket-domain-shift/@768",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /research/minirocket-domain-shift/@768",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /research/minirocket-domain-shift/@768",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /research/minirocket-domain-shift/@768",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /research/minirocket-domain-shift/@768",
+   "pass": true,
+   "detail": "width=device-width, initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /research/lite-dan/@768",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /research/lite-dan/@768",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /research/lite-dan/@768",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /research/lite-dan/@768",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /research/lite-dan/@768",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /research/lite-dan/@768",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /research/lite-dan/@768",
+   "pass": true,
+   "detail": "width=device-width, initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /research/eeg-evaluation/@768",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /research/eeg-evaluation/@768",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /research/eeg-evaluation/@768",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /research/eeg-evaluation/@768",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /research/eeg-evaluation/@768",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /research/eeg-evaluation/@768",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /research/eeg-evaluation/@768",
+   "pass": true,
+   "detail": "width=device-width, initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /research/transparent-eeg-emg-fusion/@768",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /research/transparent-eeg-emg-fusion/@768",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /research/transparent-eeg-emg-fusion/@768",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /research/transparent-eeg-emg-fusion/@768",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /research/transparent-eeg-emg-fusion/@768",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /research/transparent-eeg-emg-fusion/@768",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /research/transparent-eeg-emg-fusion/@768",
+   "pass": true,
+   "detail": "width=device-width, initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /research/control-utility/@768",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /research/control-utility/@768",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /research/control-utility/@768",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /research/control-utility/@768",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /research/control-utility/@768",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /research/control-utility/@768",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /research/control-utility/@768",
+   "pass": true,
+   "detail": "width=device-width, initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /said/@768",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /said/@768",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /said/@768",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /said/@768",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /said/@768",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /said/@768",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /said/@768",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /said/cv.html@768",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /said/cv.html@768",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /said/cv.html@768",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /said/cv.html@768",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /said/cv.html@768",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /said/cv.html@768",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /said/cv.html@768",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /said/evidence.html@768",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /said/evidence.html@768",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /said/evidence.html@768",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /said/evidence.html@768",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /said/evidence.html@768",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /said/evidence.html@768",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /said/evidence.html@768",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /daad/@768",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /daad/@768",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /daad/@768",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /daad/@768",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /daad/@768",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /daad/@768",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /daad/@768",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /daad/cv.html@768",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /daad/cv.html@768",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /daad/cv.html@768",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /daad/cv.html@768",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /daad/cv.html@768",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /daad/cv.html@768",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /daad/cv.html@768",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /daad/evidence.html@768",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /daad/evidence.html@768",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /daad/evidence.html@768",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /daad/evidence.html@768",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /daad/evidence.html@768",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /daad/evidence.html@768",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /daad/evidence.html@768",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /maia/@768",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /maia/@768",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /maia/@768",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /maia/@768",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /maia/@768",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /maia/@768",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /maia/@768",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /maia/cv.html@768",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /maia/cv.html@768",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /maia/cv.html@768",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /maia/cv.html@768",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /maia/cv.html@768",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /maia/cv.html@768",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /maia/cv.html@768",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /maia/evidence.html@768",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /maia/evidence.html@768",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /maia/evidence.html@768",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /maia/evidence.html@768",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /maia/evidence.html@768",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /maia/evidence.html@768",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /maia/evidence.html@768",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /emai/@768",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /emai/@768",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /emai/@768",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /emai/@768",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /emai/@768",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /emai/@768",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /emai/@768",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /emai/cv.html@768",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /emai/cv.html@768",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /emai/cv.html@768",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /emai/cv.html@768",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /emai/cv.html@768",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /emai/cv.html@768",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /emai/cv.html@768",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /emai/evidence.html@768",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /emai/evidence.html@768",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /emai/evidence.html@768",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /emai/evidence.html@768",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /emai/evidence.html@768",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /emai/evidence.html@768",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /emai/evidence.html@768",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /eiffel/@768",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /eiffel/@768",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /eiffel/@768",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /eiffel/@768",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /eiffel/@768",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /eiffel/@768",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /eiffel/@768",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /eiffel/cv.html@768",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /eiffel/cv.html@768",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /eiffel/cv.html@768",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /eiffel/cv.html@768",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /eiffel/cv.html@768",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /eiffel/cv.html@768",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /eiffel/cv.html@768",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /eiffel/evidence.html@768",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /eiffel/evidence.html@768",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /eiffel/evidence.html@768",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /eiffel/evidence.html@768",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /eiffel/evidence.html@768",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /eiffel/evidence.html@768",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /eiffel/evidence.html@768",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /bseisu/@768",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /bseisu/@768",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /bseisu/@768",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /bseisu/@768",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /bseisu/@768",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /bseisu/@768",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /bseisu/@768",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /bseisu/cv.html@768",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /bseisu/cv.html@768",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /bseisu/cv.html@768",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /bseisu/cv.html@768",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /bseisu/cv.html@768",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /bseisu/cv.html@768",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /bseisu/cv.html@768",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /bseisu/evidence.html@768",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /bseisu/evidence.html@768",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /bseisu/evidence.html@768",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /bseisu/evidence.html@768",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /bseisu/evidence.html@768",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /bseisu/evidence.html@768",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /bseisu/evidence.html@768",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /stipendium/@768",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /stipendium/@768",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /stipendium/@768",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /stipendium/@768",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /stipendium/@768",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /stipendium/@768",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /stipendium/@768",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /stipendium/cv.html@768",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /stipendium/cv.html@768",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /stipendium/cv.html@768",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /stipendium/cv.html@768",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /stipendium/cv.html@768",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /stipendium/cv.html@768",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /stipendium/cv.html@768",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /stipendium/evidence.html@768",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /stipendium/evidence.html@768",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /stipendium/evidence.html@768",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /stipendium/evidence.html@768",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /stipendium/evidence.html@768",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /stipendium/evidence.html@768",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /stipendium/evidence.html@768",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /fulbright/@768",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /fulbright/@768",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /fulbright/@768",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /fulbright/@768",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /fulbright/@768",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /fulbright/@768",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /fulbright/@768",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /fulbright/cv.html@768",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /fulbright/cv.html@768",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /fulbright/cv.html@768",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /fulbright/cv.html@768",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /fulbright/cv.html@768",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /fulbright/cv.html@768",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /fulbright/cv.html@768",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /fulbright/evidence.html@768",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /fulbright/evidence.html@768",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /fulbright/evidence.html@768",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /fulbright/evidence.html@768",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /fulbright/evidence.html@768",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /fulbright/evidence.html@768",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /fulbright/evidence.html@768",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /@1280",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /@1280",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /@1280",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /@1280",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /@1280",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /@1280",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /@1280",
+   "pass": true,
+   "detail": "width=device-width, initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /research/@1280",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /research/@1280",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /research/@1280",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /research/@1280",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /research/@1280",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /research/@1280",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /research/@1280",
+   "pass": true,
+   "detail": "width=device-width, initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /systems/@1280",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /systems/@1280",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /systems/@1280",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /systems/@1280",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /systems/@1280",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /systems/@1280",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /systems/@1280",
+   "pass": true,
+   "detail": "width=device-width, initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /outputs/@1280",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /outputs/@1280",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /outputs/@1280",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /outputs/@1280",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /outputs/@1280",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /outputs/@1280",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /outputs/@1280",
+   "pass": true,
+   "detail": "width=device-width, initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /cv/@1280",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /cv/@1280",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /cv/@1280",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /cv/@1280",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /cv/@1280",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /cv/@1280",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /cv/@1280",
+   "pass": true,
+   "detail": "width=device-width, initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /about/@1280",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /about/@1280",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /about/@1280",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /about/@1280",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /about/@1280",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /about/@1280",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /about/@1280",
+   "pass": true,
+   "detail": "width=device-width, initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /contact/@1280",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /contact/@1280",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /contact/@1280",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /contact/@1280",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /contact/@1280",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /contact/@1280",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /contact/@1280",
+   "pass": true,
+   "detail": "width=device-width, initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /research/metric-integrity/@1280",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /research/metric-integrity/@1280",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /research/metric-integrity/@1280",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /research/metric-integrity/@1280",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /research/metric-integrity/@1280",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /research/metric-integrity/@1280",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /research/metric-integrity/@1280",
+   "pass": true,
+   "detail": "width=device-width, initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /research/minirocket-domain-shift/@1280",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /research/minirocket-domain-shift/@1280",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /research/minirocket-domain-shift/@1280",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /research/minirocket-domain-shift/@1280",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /research/minirocket-domain-shift/@1280",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /research/minirocket-domain-shift/@1280",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /research/minirocket-domain-shift/@1280",
+   "pass": true,
+   "detail": "width=device-width, initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /research/lite-dan/@1280",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /research/lite-dan/@1280",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /research/lite-dan/@1280",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /research/lite-dan/@1280",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /research/lite-dan/@1280",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /research/lite-dan/@1280",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /research/lite-dan/@1280",
+   "pass": true,
+   "detail": "width=device-width, initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /research/eeg-evaluation/@1280",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /research/eeg-evaluation/@1280",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /research/eeg-evaluation/@1280",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /research/eeg-evaluation/@1280",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /research/eeg-evaluation/@1280",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /research/eeg-evaluation/@1280",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /research/eeg-evaluation/@1280",
+   "pass": true,
+   "detail": "width=device-width, initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /research/transparent-eeg-emg-fusion/@1280",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /research/transparent-eeg-emg-fusion/@1280",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /research/transparent-eeg-emg-fusion/@1280",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /research/transparent-eeg-emg-fusion/@1280",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /research/transparent-eeg-emg-fusion/@1280",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /research/transparent-eeg-emg-fusion/@1280",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /research/transparent-eeg-emg-fusion/@1280",
+   "pass": true,
+   "detail": "width=device-width, initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /research/control-utility/@1280",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /research/control-utility/@1280",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /research/control-utility/@1280",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /research/control-utility/@1280",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /research/control-utility/@1280",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /research/control-utility/@1280",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /research/control-utility/@1280",
+   "pass": true,
+   "detail": "width=device-width, initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /said/@1280",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /said/@1280",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /said/@1280",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /said/@1280",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /said/@1280",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /said/@1280",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /said/@1280",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /said/cv.html@1280",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /said/cv.html@1280",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /said/cv.html@1280",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /said/cv.html@1280",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /said/cv.html@1280",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /said/cv.html@1280",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /said/cv.html@1280",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /said/evidence.html@1280",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /said/evidence.html@1280",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /said/evidence.html@1280",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /said/evidence.html@1280",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /said/evidence.html@1280",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /said/evidence.html@1280",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /said/evidence.html@1280",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /daad/@1280",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /daad/@1280",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /daad/@1280",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /daad/@1280",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /daad/@1280",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /daad/@1280",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /daad/@1280",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /daad/cv.html@1280",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /daad/cv.html@1280",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /daad/cv.html@1280",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /daad/cv.html@1280",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /daad/cv.html@1280",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /daad/cv.html@1280",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /daad/cv.html@1280",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /daad/evidence.html@1280",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /daad/evidence.html@1280",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /daad/evidence.html@1280",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /daad/evidence.html@1280",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /daad/evidence.html@1280",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /daad/evidence.html@1280",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /daad/evidence.html@1280",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /maia/@1280",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /maia/@1280",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /maia/@1280",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /maia/@1280",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /maia/@1280",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /maia/@1280",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /maia/@1280",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /maia/cv.html@1280",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /maia/cv.html@1280",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /maia/cv.html@1280",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /maia/cv.html@1280",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /maia/cv.html@1280",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /maia/cv.html@1280",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /maia/cv.html@1280",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /maia/evidence.html@1280",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /maia/evidence.html@1280",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /maia/evidence.html@1280",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /maia/evidence.html@1280",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /maia/evidence.html@1280",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /maia/evidence.html@1280",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /maia/evidence.html@1280",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /emai/@1280",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /emai/@1280",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /emai/@1280",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /emai/@1280",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /emai/@1280",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /emai/@1280",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /emai/@1280",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /emai/cv.html@1280",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /emai/cv.html@1280",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /emai/cv.html@1280",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /emai/cv.html@1280",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /emai/cv.html@1280",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /emai/cv.html@1280",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /emai/cv.html@1280",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /emai/evidence.html@1280",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /emai/evidence.html@1280",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /emai/evidence.html@1280",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /emai/evidence.html@1280",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /emai/evidence.html@1280",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /emai/evidence.html@1280",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /emai/evidence.html@1280",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /eiffel/@1280",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /eiffel/@1280",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /eiffel/@1280",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /eiffel/@1280",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /eiffel/@1280",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /eiffel/@1280",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /eiffel/@1280",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /eiffel/cv.html@1280",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /eiffel/cv.html@1280",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /eiffel/cv.html@1280",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /eiffel/cv.html@1280",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /eiffel/cv.html@1280",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /eiffel/cv.html@1280",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /eiffel/cv.html@1280",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /eiffel/evidence.html@1280",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /eiffel/evidence.html@1280",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /eiffel/evidence.html@1280",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /eiffel/evidence.html@1280",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /eiffel/evidence.html@1280",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /eiffel/evidence.html@1280",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /eiffel/evidence.html@1280",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /bseisu/@1280",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /bseisu/@1280",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /bseisu/@1280",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /bseisu/@1280",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /bseisu/@1280",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /bseisu/@1280",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /bseisu/@1280",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /bseisu/cv.html@1280",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /bseisu/cv.html@1280",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /bseisu/cv.html@1280",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /bseisu/cv.html@1280",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /bseisu/cv.html@1280",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /bseisu/cv.html@1280",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /bseisu/cv.html@1280",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /bseisu/evidence.html@1280",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /bseisu/evidence.html@1280",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /bseisu/evidence.html@1280",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /bseisu/evidence.html@1280",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /bseisu/evidence.html@1280",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /bseisu/evidence.html@1280",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /bseisu/evidence.html@1280",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /stipendium/@1280",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /stipendium/@1280",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /stipendium/@1280",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /stipendium/@1280",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /stipendium/@1280",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /stipendium/@1280",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /stipendium/@1280",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /stipendium/cv.html@1280",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /stipendium/cv.html@1280",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /stipendium/cv.html@1280",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /stipendium/cv.html@1280",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /stipendium/cv.html@1280",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /stipendium/cv.html@1280",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /stipendium/cv.html@1280",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /stipendium/evidence.html@1280",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /stipendium/evidence.html@1280",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /stipendium/evidence.html@1280",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /stipendium/evidence.html@1280",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /stipendium/evidence.html@1280",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /stipendium/evidence.html@1280",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /stipendium/evidence.html@1280",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /fulbright/@1280",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /fulbright/@1280",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /fulbright/@1280",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /fulbright/@1280",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /fulbright/@1280",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /fulbright/@1280",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /fulbright/@1280",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /fulbright/cv.html@1280",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /fulbright/cv.html@1280",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /fulbright/cv.html@1280",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /fulbright/cv.html@1280",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /fulbright/cv.html@1280",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /fulbright/cv.html@1280",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /fulbright/cv.html@1280",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /fulbright/evidence.html@1280",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /fulbright/evidence.html@1280",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /fulbright/evidence.html@1280",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /fulbright/evidence.html@1280",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /fulbright/evidence.html@1280",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /fulbright/evidence.html@1280",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /fulbright/evidence.html@1280",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /@1440",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /@1440",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /@1440",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /@1440",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /@1440",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /@1440",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /@1440",
+   "pass": true,
+   "detail": "width=device-width, initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /research/@1440",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /research/@1440",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /research/@1440",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /research/@1440",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /research/@1440",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /research/@1440",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /research/@1440",
+   "pass": true,
+   "detail": "width=device-width, initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /systems/@1440",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /systems/@1440",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /systems/@1440",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /systems/@1440",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /systems/@1440",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /systems/@1440",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /systems/@1440",
+   "pass": true,
+   "detail": "width=device-width, initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /outputs/@1440",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /outputs/@1440",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /outputs/@1440",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /outputs/@1440",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /outputs/@1440",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /outputs/@1440",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /outputs/@1440",
+   "pass": true,
+   "detail": "width=device-width, initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /cv/@1440",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /cv/@1440",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /cv/@1440",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /cv/@1440",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /cv/@1440",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /cv/@1440",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /cv/@1440",
+   "pass": true,
+   "detail": "width=device-width, initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /about/@1440",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /about/@1440",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /about/@1440",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /about/@1440",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /about/@1440",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /about/@1440",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /about/@1440",
+   "pass": true,
+   "detail": "width=device-width, initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /contact/@1440",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /contact/@1440",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /contact/@1440",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /contact/@1440",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /contact/@1440",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /contact/@1440",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /contact/@1440",
+   "pass": true,
+   "detail": "width=device-width, initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /research/metric-integrity/@1440",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /research/metric-integrity/@1440",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /research/metric-integrity/@1440",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /research/metric-integrity/@1440",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /research/metric-integrity/@1440",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /research/metric-integrity/@1440",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /research/metric-integrity/@1440",
+   "pass": true,
+   "detail": "width=device-width, initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /research/minirocket-domain-shift/@1440",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /research/minirocket-domain-shift/@1440",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /research/minirocket-domain-shift/@1440",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /research/minirocket-domain-shift/@1440",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /research/minirocket-domain-shift/@1440",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /research/minirocket-domain-shift/@1440",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /research/minirocket-domain-shift/@1440",
+   "pass": true,
+   "detail": "width=device-width, initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /research/lite-dan/@1440",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /research/lite-dan/@1440",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /research/lite-dan/@1440",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /research/lite-dan/@1440",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /research/lite-dan/@1440",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /research/lite-dan/@1440",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /research/lite-dan/@1440",
+   "pass": true,
+   "detail": "width=device-width, initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /research/eeg-evaluation/@1440",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /research/eeg-evaluation/@1440",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /research/eeg-evaluation/@1440",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /research/eeg-evaluation/@1440",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /research/eeg-evaluation/@1440",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /research/eeg-evaluation/@1440",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /research/eeg-evaluation/@1440",
+   "pass": true,
+   "detail": "width=device-width, initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /research/transparent-eeg-emg-fusion/@1440",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /research/transparent-eeg-emg-fusion/@1440",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /research/transparent-eeg-emg-fusion/@1440",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /research/transparent-eeg-emg-fusion/@1440",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /research/transparent-eeg-emg-fusion/@1440",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /research/transparent-eeg-emg-fusion/@1440",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /research/transparent-eeg-emg-fusion/@1440",
+   "pass": true,
+   "detail": "width=device-width, initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /research/control-utility/@1440",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /research/control-utility/@1440",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /research/control-utility/@1440",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /research/control-utility/@1440",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /research/control-utility/@1440",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /research/control-utility/@1440",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /research/control-utility/@1440",
+   "pass": true,
+   "detail": "width=device-width, initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /said/@1440",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /said/@1440",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /said/@1440",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /said/@1440",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /said/@1440",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /said/@1440",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /said/@1440",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /said/cv.html@1440",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /said/cv.html@1440",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /said/cv.html@1440",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /said/cv.html@1440",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /said/cv.html@1440",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /said/cv.html@1440",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /said/cv.html@1440",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /said/evidence.html@1440",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /said/evidence.html@1440",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /said/evidence.html@1440",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /said/evidence.html@1440",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /said/evidence.html@1440",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /said/evidence.html@1440",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /said/evidence.html@1440",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /daad/@1440",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /daad/@1440",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /daad/@1440",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /daad/@1440",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /daad/@1440",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /daad/@1440",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /daad/@1440",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /daad/cv.html@1440",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /daad/cv.html@1440",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /daad/cv.html@1440",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /daad/cv.html@1440",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /daad/cv.html@1440",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /daad/cv.html@1440",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /daad/cv.html@1440",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /daad/evidence.html@1440",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /daad/evidence.html@1440",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /daad/evidence.html@1440",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /daad/evidence.html@1440",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /daad/evidence.html@1440",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /daad/evidence.html@1440",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /daad/evidence.html@1440",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /maia/@1440",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /maia/@1440",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /maia/@1440",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /maia/@1440",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /maia/@1440",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /maia/@1440",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /maia/@1440",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /maia/cv.html@1440",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /maia/cv.html@1440",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /maia/cv.html@1440",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /maia/cv.html@1440",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /maia/cv.html@1440",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /maia/cv.html@1440",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /maia/cv.html@1440",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /maia/evidence.html@1440",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /maia/evidence.html@1440",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /maia/evidence.html@1440",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /maia/evidence.html@1440",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /maia/evidence.html@1440",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /maia/evidence.html@1440",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /maia/evidence.html@1440",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /emai/@1440",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /emai/@1440",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /emai/@1440",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /emai/@1440",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /emai/@1440",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /emai/@1440",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /emai/@1440",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /emai/cv.html@1440",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /emai/cv.html@1440",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /emai/cv.html@1440",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /emai/cv.html@1440",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /emai/cv.html@1440",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /emai/cv.html@1440",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /emai/cv.html@1440",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /emai/evidence.html@1440",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /emai/evidence.html@1440",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /emai/evidence.html@1440",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /emai/evidence.html@1440",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /emai/evidence.html@1440",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /emai/evidence.html@1440",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /emai/evidence.html@1440",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /eiffel/@1440",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /eiffel/@1440",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /eiffel/@1440",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /eiffel/@1440",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /eiffel/@1440",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /eiffel/@1440",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /eiffel/@1440",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /eiffel/cv.html@1440",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /eiffel/cv.html@1440",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /eiffel/cv.html@1440",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /eiffel/cv.html@1440",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /eiffel/cv.html@1440",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /eiffel/cv.html@1440",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /eiffel/cv.html@1440",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /eiffel/evidence.html@1440",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /eiffel/evidence.html@1440",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /eiffel/evidence.html@1440",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /eiffel/evidence.html@1440",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /eiffel/evidence.html@1440",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /eiffel/evidence.html@1440",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /eiffel/evidence.html@1440",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /bseisu/@1440",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /bseisu/@1440",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /bseisu/@1440",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /bseisu/@1440",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /bseisu/@1440",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /bseisu/@1440",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /bseisu/@1440",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /bseisu/cv.html@1440",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /bseisu/cv.html@1440",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /bseisu/cv.html@1440",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /bseisu/cv.html@1440",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /bseisu/cv.html@1440",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /bseisu/cv.html@1440",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /bseisu/cv.html@1440",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /bseisu/evidence.html@1440",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /bseisu/evidence.html@1440",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /bseisu/evidence.html@1440",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /bseisu/evidence.html@1440",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /bseisu/evidence.html@1440",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /bseisu/evidence.html@1440",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /bseisu/evidence.html@1440",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /stipendium/@1440",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /stipendium/@1440",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /stipendium/@1440",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /stipendium/@1440",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /stipendium/@1440",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /stipendium/@1440",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /stipendium/@1440",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /stipendium/cv.html@1440",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /stipendium/cv.html@1440",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /stipendium/cv.html@1440",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /stipendium/cv.html@1440",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /stipendium/cv.html@1440",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /stipendium/cv.html@1440",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /stipendium/cv.html@1440",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /stipendium/evidence.html@1440",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /stipendium/evidence.html@1440",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /stipendium/evidence.html@1440",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /stipendium/evidence.html@1440",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /stipendium/evidence.html@1440",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /stipendium/evidence.html@1440",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /stipendium/evidence.html@1440",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /fulbright/@1440",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /fulbright/@1440",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /fulbright/@1440",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /fulbright/@1440",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /fulbright/@1440",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /fulbright/@1440",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /fulbright/@1440",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /fulbright/cv.html@1440",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /fulbright/cv.html@1440",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /fulbright/cv.html@1440",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /fulbright/cv.html@1440",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /fulbright/cv.html@1440",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /fulbright/cv.html@1440",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /fulbright/cv.html@1440",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "no horizontal overflow /fulbright/evidence.html@1440",
+   "pass": true,
+   "detail": "overflow 0px"
+  },
+  {
+   "name": "one h1 /fulbright/evidence.html@1440",
+   "pass": true,
+   "detail": "h1 count 1"
+  },
+  {
+   "name": "no console errors /fulbright/evidence.html@1440",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "images have alt /fulbright/evidence.html@1440",
+   "pass": true,
+   "detail": "0 without alt"
+  },
+  {
+   "name": "links/buttons have names /fulbright/evidence.html@1440",
+   "pass": true,
+   "detail": "0 unnamed"
+  },
+  {
+   "name": "lang set /fulbright/evidence.html@1440",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom not restricted /fulbright/evidence.html@1440",
+   "pass": true,
+   "detail": "width=device-width,initial-scale=1"
+  },
+  {
+   "name": "internal link resolves /",
+   "pass": true,
+   "detail": "status 200"
+  },
+  {
+   "name": "internal link resolves /research",
+   "pass": true,
+   "detail": "status 200"
+  },
+  {
+   "name": "internal link resolves /systems",
+   "pass": true,
+   "detail": "status 200"
+  },
+  {
+   "name": "internal link resolves /outputs",
+   "pass": true,
+   "detail": "status 200"
+  },
+  {
+   "name": "internal link resolves /about",
+   "pass": true,
+   "detail": "status 200"
+  },
+  {
+   "name": "internal link resolves /cv",
+   "pass": true,
+   "detail": "status 200"
+  },
+  {
+   "name": "internal link resolves /contact",
+   "pass": true,
+   "detail": "status 200"
+  },
+  {
+   "name": "internal link resolves /cv/Qussai_Adlbi_CV.pdf",
+   "pass": true,
+   "detail": "status 200"
+  },
+  {
+   "name": "internal link resolves /research/metric-integrity",
+   "pass": true,
+   "detail": "status 200"
+  },
+  {
+   "name": "internal link resolves /research/minirocket-domain-shift",
+   "pass": true,
+   "detail": "status 200"
+  },
+  {
+   "name": "internal link resolves /research/lite-dan",
+   "pass": true,
+   "detail": "status 200"
+  },
+  {
+   "name": "internal link resolves /research/eeg-evaluation",
+   "pass": true,
+   "detail": "status 200"
+  },
+  {
+   "name": "internal link resolves /research/transparent-eeg-emg-fusion",
+   "pass": true,
+   "detail": "status 200"
+  },
+  {
+   "name": "internal link resolves /research/control-utility",
+   "pass": true,
+   "detail": "status 200"
+  },
+  {
+   "name": "internal link resolves /said/index.html",
+   "pass": true,
+   "detail": "status 200"
+  },
+  {
+   "name": "internal link resolves /said/cv.html",
+   "pass": true,
+   "detail": "status 200"
+  },
+  {
+   "name": "internal link resolves /said/evidence.html",
+   "pass": true,
+   "detail": "status 200"
+  },
+  {
+   "name": "internal link resolves /daad/index.html",
+   "pass": true,
+   "detail": "status 200"
+  },
+  {
+   "name": "internal link resolves /daad/cv.html",
+   "pass": true,
+   "detail": "status 200"
+  },
+  {
+   "name": "internal link resolves /daad/evidence.html",
+   "pass": true,
+   "detail": "status 200"
+  },
+  {
+   "name": "internal link resolves /maia/index.html",
+   "pass": true,
+   "detail": "status 200"
+  },
+  {
+   "name": "internal link resolves /maia/cv.html",
+   "pass": true,
+   "detail": "status 200"
+  },
+  {
+   "name": "internal link resolves /maia/evidence.html",
+   "pass": true,
+   "detail": "status 200"
+  },
+  {
+   "name": "internal link resolves /emai/index.html",
+   "pass": true,
+   "detail": "status 200"
+  },
+  {
+   "name": "internal link resolves /emai/cv.html",
+   "pass": true,
+   "detail": "status 200"
+  },
+  {
+   "name": "internal link resolves /emai/evidence.html",
+   "pass": true,
+   "detail": "status 200"
+  },
+  {
+   "name": "internal link resolves /eiffel/index.html",
+   "pass": true,
+   "detail": "status 200"
+  },
+  {
+   "name": "internal link resolves /eiffel/cv.html",
+   "pass": true,
+   "detail": "status 200"
+  },
+  {
+   "name": "internal link resolves /eiffel/evidence.html",
+   "pass": true,
+   "detail": "status 200"
+  },
+  {
+   "name": "internal link resolves /bseisu/index.html",
+   "pass": true,
+   "detail": "status 200"
+  },
+  {
+   "name": "internal link resolves /bseisu/cv.html",
+   "pass": true,
+   "detail": "status 200"
+  },
+  {
+   "name": "internal link resolves /bseisu/evidence.html",
+   "pass": true,
+   "detail": "status 200"
+  },
+  {
+   "name": "internal link resolves /stipendium/index.html",
+   "pass": true,
+   "detail": "status 200"
+  },
+  {
+   "name": "internal link resolves /stipendium/cv.html",
+   "pass": true,
+   "detail": "status 200"
+  },
+  {
+   "name": "internal link resolves /stipendium/evidence.html",
+   "pass": true,
+   "detail": "status 200"
+  },
+  {
+   "name": "internal link resolves /fulbright/index.html",
+   "pass": true,
+   "detail": "status 200"
+  },
+  {
+   "name": "internal link resolves /fulbright/cv.html",
+   "pass": true,
+   "detail": "status 200"
+  },
+  {
+   "name": "internal link resolves /fulbright/evidence.html",
+   "pass": true,
+   "detail": "status 200"
+  },
+  {
+   "name": "keyboard: focused elements show a focus indicator (first 14 tab stops)",
+   "pass": true,
+   "detail": "0 of 14 without indicator"
+  },
+  {
+   "name": "mobile menu button exists with aria-expanded",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile menu opens with the keyboard",
+   "pass": true,
+   "detail": "aria-expanded=true"
+  },
+  {
+   "name": "axe: no serious or critical violations",
+   "pass": true,
+   "detail": ""
+  }
+ ],
+ "axe": [],
+ "warnings": []
+}

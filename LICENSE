@@ -1,0 +1,15 @@
+Copyright (c) 2026 Qussai Adlbi. All rights reserved.
+
+No licence is granted for this repository's source code, website text, research
+writing, CV or images. Viewing the published website and reading this repository
+are permitted; copying, redistribution, or derivative use requires the written
+permission of the copyright holder.
+
+This is a deliberately conservative default. The author's separate research
+software repositories (MyoControl, MyoAdapt, MyoSim, BioSignal-FM, Human Motor
+Intelligence and the paper repositories) carry their own licences, stated in each
+repository, and are not governed by this file. Third-party components used here
+retain their original licences; see THIRD_PARTY_NOTICES.md.
+
+If an open licence is intended for the site source, replace this file with the
+chosen licence text and update the "license" field in package.json.

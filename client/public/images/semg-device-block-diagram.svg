@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="IBM Plex Sans, Arial, Helvetica, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#5B6B65"/></marker></defs>
+<rect width="1000" height="560" fill="#FBF8F2"/>
+<text x="500.0" y="46" text-anchor="middle" font-size="26" font-family="Georgia, serif" fill="#14241F">Block diagram of the sEMG muscle-tension device</text>
+<text x="500.0" y="70" text-anchor="middle" font-size="13.5" fill="#5B6B65">Redrawn in English from my original drawing. Values are unchanged.</text>
+<path d="M200.0 180.0 H217.0" stroke="#5B6B65" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M393.0 180.0 H410.0" stroke="#5B6B65" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M586.0 180.0 H603.0" stroke="#5B6B65" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M779.0 180.0 H796.0" stroke="#5B6B65" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M886.0 270 V302.0 H114.0 V330" stroke="#5B6B65" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M200.0 424.0 H217.0" stroke="#5B6B65" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M393.0 424.0 H410.0" stroke="#5B6B65" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M586.0 424.0 H603.0" stroke="#5B6B65" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M779.0 424.0 H796.0" stroke="#5B6B65" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<rect x="30.0" y="92" width="168" height="176" rx="3" fill="#E3EFEC" stroke="#0D6B66" stroke-width="1.5"/>
+<text x="42.0" y="114" font-size="11" font-weight="700" fill="#97472F" letter-spacing="1">01</text>
+<circle cx="80.0" cy="154" r="9" stroke="#0D6B66" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="114.0" cy="154" r="9" stroke="#0D6B66" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="148.0" cy="154" r="9" stroke="#0D6B66" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="80.0" y="158" text-anchor="middle" font-size="12" fill="#0D6B66">+</text><text x="114.0" y="158" text-anchor="middle" font-size="12" fill="#0D6B66">−</text><text x="148.0" y="157" text-anchor="middle" font-size="7.5" fill="#0D6B66">REF</text>
+<text x="114.0" y="202" text-anchor="middle" font-size="14.5" font-weight="700" fill="#14241F">Electrode inputs</text>
+<text x="114.0" y="223" text-anchor="middle" font-size="13" fill="#0D6B66" font-weight="600">Positive (+)</text>
+<text x="114.0" y="240" text-anchor="middle" font-size="11.5" fill="#5B6B65">Negative (−) and reference</text>
+<rect x="223.0" y="92" width="168" height="176" rx="3" fill="#E3EFEC" stroke="#0D6B66" stroke-width="1.5"/>
+<text x="235.0" y="114" font-size="11" font-weight="700" fill="#97472F" letter-spacing="1">02</text>
+<path d="M285.0 136 L331.0 154 L285.0 172 Z" stroke="#0D6B66" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M267.0 146 h18 M267.0 162 h18 M331.0 154 h16" stroke="#0D6B66" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="307.0" y="202" text-anchor="middle" font-size="14.5" font-weight="700" fill="#14241F">Instrumentation</text>
+<text x="307.0" y="219" text-anchor="middle" font-size="14.5" font-weight="700" fill="#14241F">amplifier</text>
+<text x="307.0" y="240" text-anchor="middle" font-size="13" fill="#0D6B66" font-weight="600">AD620</text>
+<text x="307.0" y="257" text-anchor="middle" font-size="11.5" fill="#5B6B65">Gain 10</text>
+<rect x="416.0" y="92" width="168" height="176" rx="3" fill="#E3EFEC" stroke="#0D6B66" stroke-width="1.5"/>
+<text x="428.0" y="114" font-size="11" font-weight="700" fill="#97472F" letter-spacing="1">03</text>
+<path d="M460.0 170 C488.0 170 486.0 140 508.0 140 H540.0" stroke="#0D6B66" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="500.0" y="202" text-anchor="middle" font-size="14.5" font-weight="700" fill="#14241F">High-pass filter</text>
+<text x="500.0" y="223" text-anchor="middle" font-size="13" fill="#0D6B66" font-weight="600">cutoff 20 Hz</text>
+<rect x="609.0" y="92" width="168" height="176" rx="3" fill="#E3EFEC" stroke="#0D6B66" stroke-width="1.5"/>
+<text x="621.0" y="114" font-size="11" font-weight="700" fill="#97472F" letter-spacing="1">04</text>
+<path d="M653.0 140 H685.0 C707.0 140 705.0 170 733.0 170" stroke="#0D6B66" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="693.0" y="202" text-anchor="middle" font-size="14.5" font-weight="700" fill="#14241F">Low-pass filter</text>
+<text x="693.0" y="223" text-anchor="middle" font-size="13" fill="#0D6B66" font-weight="600">cutoff 450 Hz</text>
+<rect x="802.0" y="92" width="168" height="176" rx="3" fill="#E3EFEC" stroke="#0D6B66" stroke-width="1.5"/>
+<text x="814.0" y="114" font-size="11" font-weight="700" fill="#97472F" letter-spacing="1">05</text>
+<path d="M846.0 142 H876.0 L886.0 170 L896.0 142 H926.0" stroke="#0D6B66" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="886.0" y="202" text-anchor="middle" font-size="14.5" font-weight="700" fill="#14241F">Notch filter</text>
+<text x="886.0" y="223" text-anchor="middle" font-size="13" fill="#0D6B66" font-weight="600">50 Hz</text>
+<rect x="30.0" y="336" width="168" height="176" rx="3" fill="#E3EFEC" stroke="#0D6B66" stroke-width="1.5"/>
+<text x="42.0" y="358" font-size="11" font-weight="700" fill="#97472F" letter-spacing="1">06</text>
+<path d="M76.0 384 V412 M92.0 384 V412" stroke="#0D6B66" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="84.0" y="403" text-anchor="middle" font-size="15" fill="#0D6B66" font-style="italic">x</text><path d="M116.0 386 L116.0 410 L136.0 398 Z M138.0 386 V410 M110.0 398 h-0 M138.0 398 h14" stroke="#0D6B66" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="114.0" y="446" text-anchor="middle" font-size="14.5" font-weight="700" fill="#14241F">Precision rectifier</text>
+<text x="114.0" y="467" text-anchor="middle" font-size="13" fill="#0D6B66" font-weight="600">absolute value</text>
+<rect x="223.0" y="336" width="168" height="176" rx="3" fill="#E3EFEC" stroke="#0D6B66" stroke-width="1.5"/>
+<text x="235.0" y="358" font-size="11" font-weight="700" fill="#97472F" letter-spacing="1">07</text>
+<polyline points="267.0,393.8 271.0,403.18 275.0,391.84 279.0,405.14 283.0,389.88 287.0,407.1 291.0,387.92 295.0,409.06 299.0,385.96 303.0,411.02 307.0,384.0 311.0,411.02 315.0,385.96 319.0,409.06 323.0,387.92 327.0,407.1 331.0,389.88 335.0,405.14 339.0,391.84 343.0,403.18 347.0,393.8" stroke="#0D6B66" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M267.0 408 C287.0 380 327.0 380 347.0 408" stroke="#97472F" stroke-width="2" fill="none"/>
+<text x="307.0" y="446" text-anchor="middle" font-size="14.5" font-weight="700" fill="#14241F">Envelope low-pass</text>
+<text x="307.0" y="463" text-anchor="middle" font-size="14.5" font-weight="700" fill="#14241F">filter</text>
+<text x="307.0" y="484" text-anchor="middle" font-size="13" fill="#0D6B66" font-weight="600">cutoff 3 Hz</text>
+<rect x="416.0" y="336" width="168" height="176" rx="3" fill="#F1ECE2" stroke="#0D6B66" stroke-width="1.5"/>
+<text x="428.0" y="358" font-size="11" font-weight="700" fill="#97472F" letter-spacing="1">08</text>
+<path d="M462.0 412 h14 v-10 h14 v-10 h14 v-10 h14 v-10 h14" stroke="#0D6B66" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="500.0" y="446" text-anchor="middle" font-size="14.5" font-weight="700" fill="#14241F">ADC input</text>
+<text x="500.0" y="467" text-anchor="middle" font-size="13" fill="#0D6B66" font-weight="600">12 to 16 bit</text>
+<text x="500.0" y="484" text-anchor="middle" font-size="11.5" fill="#5B6B65">at least 1 kS/s</text>
+<rect x="609.0" y="336" width="168" height="176" rx="3" fill="#F1ECE2" stroke="#0D6B66" stroke-width="1.5"/>
+<text x="621.0" y="358" font-size="11" font-weight="700" fill="#97472F" letter-spacing="1">09</text>
+<path d="M655.0 406 q8 -22 16 0 t16 0 t16 0 t16 0" stroke="#0D6B66" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M655.0 412 v-4 M671.0 412 v-4 M687.0 412 v-4 M703.0 412 v-4 M719.0 412 v-4" stroke="#0D6B66" stroke-width="1.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="693.0" y="446" text-anchor="middle" font-size="14.5" font-weight="700" fill="#14241F">Digital filter</text>
+<text x="693.0" y="467" text-anchor="middle" font-size="13" fill="#0D6B66" font-weight="600">microcontroller</text>
+<text x="693.0" y="484" text-anchor="middle" font-size="11.5" fill="#5B6B65">sampling rate</text>
+<rect x="802.0" y="336" width="168" height="176" rx="3" fill="#F1ECE2" stroke="#0D6B66" stroke-width="1.5"/>
+<text x="814.0" y="358" font-size="11" font-weight="700" fill="#97472F" letter-spacing="1">10</text>
+<rect x="864.0" y="382" width="44" height="32" rx="3" stroke="#0D6B66" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M874.0 382 v-7 M886.0 382 v-7 M898.0 382 v-7 M874.0 414 v7 M886.0 414 v7 M898.0 414 v7" stroke="#0D6B66" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="886.0" y="446" text-anchor="middle" font-size="14.5" font-weight="700" fill="#14241F">Controller unit</text>
+<text x="886.0" y="467" text-anchor="middle" font-size="13" fill="#0D6B66" font-weight="600">MCU</text>
+<text x="886.0" y="484" text-anchor="middle" font-size="11.5" fill="#5B6B65">display · Bluetooth Low Energy</text>
+<text x="30" y="542" text-anchor="start" font-size="12" fill="#5B6B65">Signal flow: left to right along the top row, then along the bottom row. Mains notch at 50 Hz.</text></svg>

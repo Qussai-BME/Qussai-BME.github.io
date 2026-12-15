@@ -1,0 +1,1 @@
+Snapshot of `registry/papers.json` and `registry/outputs.json` from the Human Motor Intelligence registry v2.0.0 (reconciled 4 December 2026), copied unchanged from the upload kit. `scripts/check-site.mjs` compares the site against it. Known differences are listed in `docs/OPEN_ITEMS.md`.

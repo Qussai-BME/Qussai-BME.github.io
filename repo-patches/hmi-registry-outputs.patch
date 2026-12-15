@@ -1,0 +1,25 @@
+--- registry/outputs.json
++++ registry/outputs.json (proposed)
+@@ -86,6 +86,22 @@
+       "doi": "10.5281/zenodo.23406267",
+       "url": "https://doi.org/10.5281/zenodo.23406267",
+       "active": false
++    },
++    {
++      "paper": "P6",
++      "type": "software",
++      "doi": "10.5281/zenodo.24833226",
++      "url": "https://doi.org/10.5281/zenodo.24759804",
++      "latest_repository_version": "1.0.1",
++      "version": "1.0.1"
++    },
++    {
++      "paper": "HMI",
++      "type": "programme_registry_archive",
++      "version": "2.0.0",
++      "doi": "10.5281/zenodo.24850757",
++      "url": "https://doi.org/10.5281/zenodo.23406267",
++      "active": false
+     }
+   ]
+ }
