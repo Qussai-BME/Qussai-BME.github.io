@@ -15,7 +15,7 @@ concurrency:
 
 jobs:
   verify:
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -23,6 +23,17 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
+
+      # Build the downloadable PDF from the same portfolio data used by the website.
+      - name: Install CV PDF dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y python3-reportlab fonts-crosextra-carlito
+      - name: Export shared CV content
+        run: node scripts/export-content.mjs
+      - name: Generate the downloadable CV PDF
+        run: python3 scripts/build-cv.py
+
       - name: Type check
         run: npm run check
       - name: Build (vite build and route prerender)
@@ -40,7 +51,7 @@ jobs:
   deploy:
     needs: verify
     if: github.event_name != 'pull_request'
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-latest
     permissions:
       pages: write
       id-token: write
