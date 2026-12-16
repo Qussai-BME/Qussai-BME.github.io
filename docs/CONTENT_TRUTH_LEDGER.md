@@ -46,7 +46,7 @@ BioSignal-FM v4.0.3.1, MyoControl v0.5.0, MyoAdapt v2.0.0 (GitHub tag spelled `v
 | Papers 1 to 3 co-authored with Mohamad Ayham Darwich; 4 to 6 single-author | Citation files of P2 and P3; final manuscripts of P4 to P6; P1 order assumed | Checked, except P1 order |
 | Erasmus+: one semester, 12 ECTS, three courses, one grade shown | Your brief and instruction; transcript scan not machine-readable | Author-stated |
 | Device graded 91% (Excellent) | Your confirmation, 9 Dec | Author-stated; report not seen |
-| Device drawings | Your two drawings, now in English | Checked against the originals. The schematic says RG = 49.4 kΩ for a gain of 10, which does not satisfy the AD620 formula (about 5.49 kΩ); left as drawn and flagged |
+| Device drawings | The two device drawings were updated on 16 December 2026 to remove the conflicting AD620 gain/resistor labels and the unsupported ADC-resolution label. The remaining circuit layout and component values were retained unchanged. | Updated drawings visually checked|
 | ANIL: official researcher, head of lab supervises directly | Your statement, 7 Dec | Author-stated |
 | SurgIntent: one procedure, five levels, 117 passing Python tests, Quest 2 not assumed to work | Master Working Specification, 4 Dec | Checked in the specification |
 | Field review: 34 pages, 43 sources | Package of 4 Nov | Checked |
