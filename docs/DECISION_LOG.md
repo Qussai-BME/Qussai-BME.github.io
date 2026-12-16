@@ -34,3 +34,7 @@
 
 ## Round 2.1.1
 25. **Three images removed.** The two SurgIntent screenshots and the ANIL logo are gone from every page, the image register and the package. The Home block for Programme II now shows the conceptual map; the lab block is text only; the SurgIntent page keeps its map; the Translation case for SurgIntent has no figure. The device drawings, the app screenshots and the diagrams stay.
+
+## Follow-up correction — 16 December 2026
+
+26. **sEMG drawings corrected.** Removed the conflicting AD620 gain and resistor labels (RG = 49.4 kΩ and Gain = 10), together with the unsupported 12–16-bit ADC-resolution label. The remaining circuit layout, component labels, and other values were retained unchanged.
