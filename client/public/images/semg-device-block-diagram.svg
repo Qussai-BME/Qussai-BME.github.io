@@ -2,7 +2,6 @@
 <defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#5B6B65"/></marker></defs>
 <rect width="1000" height="560" fill="#FBF8F2"/>
 <text x="500.0" y="46" text-anchor="middle" font-size="26" font-family="Georgia, serif" fill="#14241F">Block diagram of the sEMG muscle-tension device</text>
-<text x="500.0" y="70" text-anchor="middle" font-size="13.5" fill="#5B6B65">Redrawn in English from my original drawing. Values are unchanged.</text>
 <path d="M200.0 180.0 H217.0" stroke="#5B6B65" stroke-width="2" fill="none" marker-end="url(#a)"/>
 <path d="M393.0 180.0 H410.0" stroke="#5B6B65" stroke-width="2" fill="none" marker-end="url(#a)"/>
 <path d="M586.0 180.0 H603.0" stroke="#5B6B65" stroke-width="2" fill="none" marker-end="url(#a)"/>
