@@ -410,7 +410,7 @@ export const education: { date: string; title: string; institution: string; desc
     institution: "Pázmány Péter Catholic University, Budapest, Hungary",
     description: "One semester in the 2025/26 international programme, taught in English, worth 12 ECTS. It was a term of coursework, not a degree or a research post.",
     coursework: [
-      "Sensor Technologies and Biological Sensing: Excellent (5/5)",
+      "Sensor Technologies and Biological Sensing",
       "Neural Interfaces and Prostheses",
       "Introduction to Artificial Intelligence",
     ],
