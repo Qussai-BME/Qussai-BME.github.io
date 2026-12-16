@@ -54,7 +54,6 @@
 <text x="428.0" y="358" font-size="11" font-weight="700" fill="#97472F" letter-spacing="1">08</text>
 <path d="M462.0 412 h14 v-10 h14 v-10 h14 v-10 h14 v-10 h14" stroke="#0D6B66" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="500.0" y="446" text-anchor="middle" font-size="14.5" font-weight="700" fill="#14241F">ADC input</text>
-<text x="500.0" y="467" text-anchor="middle" font-size="13" fill="#0D6B66" font-weight="600">12 to 16 bit</text>
 <text x="500.0" y="484" text-anchor="middle" font-size="11.5" fill="#5B6B65">at least 1 kS/s</text>
 <rect x="609.0" y="336" width="168" height="176" rx="3" fill="#F1ECE2" stroke="#0D6B66" stroke-width="1.5"/>
 <text x="621.0" y="358" font-size="11" font-weight="700" fill="#97472F" letter-spacing="1">09</text>
